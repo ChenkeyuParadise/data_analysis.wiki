@@ -7,6 +7,7 @@
 #### 地点：索家坟小区
 #### 亮点：带阳台
 #### [https://bbs.byr.cn/#!article/Home/119029](https://bbs.byr.cn/#!article/Home/119029)
+![https://bbs.byr.cn/att/Home/0/119029/147789](https://bbs.byr.cn/att/Home/0/119029/147789)
 
 # 信息来源：北邮人
 ### 转租_苏州街地铁站附近小南庄小区次卧_2500/月_限女生
