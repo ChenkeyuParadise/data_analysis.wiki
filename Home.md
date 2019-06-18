@@ -17,7 +17,7 @@
 #### [https://bbs.byr.cn/#!article/Home/118610](https://bbs.byr.cn/#!article/Home/118610)
 ![https://img3.doubanio.com/view/group_topic/l/public/p181129831.webp](https://img3.doubanio.com/view/group_topic/l/public/p181129831.webp)
 
-# 信心来源：北邮人
+# 信息来源：北邮人
 ### 【求合租】上地马连洼菊园 近软件园 房东直签 朝南主卧 2850
 #### 地点：上地马连洼菊园
 #### 亮点：带阳台
