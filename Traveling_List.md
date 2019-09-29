@@ -9,12 +9,14 @@ https://you.ctrip.com/travels/europe120002/1733273.html
 多云+多云转晴
 
 
+
 天气较好不用带雨伞。
 
 ## 装载物
 行李箱+双肩包
 
-## Me：
+## <img src="https://i.ibb.co/FWhy0W7/image.jpg" width = "100" height = "100" alt="图片名称"  />
+
 
 
 #### 1、衣物
@@ -38,7 +40,7 @@ https://you.ctrip.com/travels/europe120002/1733273.html
 钱：
 4k左右的现金。
 
-## You：
+## <img src="https://i.ibb.co/n7FYpqp/image.jpg" width = "100" height = "100" alt="图片名称"  />
 
 #### 1、衣物
 备3套左右的换洗衣服，两件外套（冲锋衣 晚上御寒？），一次性内裤等。
@@ -57,3 +59,5 @@ https://you.ctrip.com/travels/europe120002/1733273.html
 
 #### 可选物品：
 水壶or水杯
+
+
